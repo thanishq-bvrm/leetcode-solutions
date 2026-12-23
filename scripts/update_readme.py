@@ -223,7 +223,7 @@ def build_progress_summary(counts: dict[str, int], entries: list[ProblemEntry]) 
 
 def build_problems_table(entries: list[ProblemEntry]) -> str:
     if not entries:
-        return "*No solutions added yet. Add your first submission or run `scripts/new_problem.py` to populate this table.*"
+        return "*No solutions added yet.*"
 
     lines = [
         "| # | Problem | Difficulty | Topics | Solution(s) | Time | Space |",
