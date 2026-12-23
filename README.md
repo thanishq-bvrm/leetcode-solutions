@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
 <!-- STATS_BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-11-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-10-brightgreen?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-12-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-11-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-1-orange?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-0-red?style=flat-square)
 <!-- STATS_BADGES:END -->
@@ -17,14 +17,14 @@ My personal collection of [LeetCode](https://leetcode.com/) solutions organized 
 <!-- PROGRESS_SUMMARY:START -->
 | Difficulty | Solved |
 | :--- | :---: |
-| Easy | 10 |
+| Easy | 11 |
 | Medium | 1 |
 | Hard | 0 |
-| **Total** | **11** |
+| **Total** | **12** |
 
 | Language | Problems |
 | :--- | :---: |
-| C++ | 11 |
+| C++ | 12 |
 <!-- PROGRESS_SUMMARY:END -->
 
 ---
@@ -65,4 +65,5 @@ Each problem lives in its own folder with its solution file(s) and notes:
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Arrays, Math, Bit Manipulation, XOR Trick | [C++](easy/0268-missing-number/solution.cpp) | `O(n)` | `O(1)` |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Arrays, Two Pointers, In-Place Modification | [C++](easy/0283-move-zeroes/solution.cpp) | `O(n^2)` | `O(n)` |
 | 0350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | Arrays, Hash Map, Frequency Counting, Two Pointers | [C++](easy/0350-intersection-of-two-arrays-ii/solution.cpp) | `O(n log n + m log m + k^2)` | `O(log n + log m)` |
+| 0448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Arrays, Cyclic Sort / Index Marking | [C++](easy/0448-find-all-numbers-disappeared-in-an-array/solution.cpp) | `O(n)` | `O(n)` |
 <!-- PROBLEMS_TABLE:END -->
