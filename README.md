@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
 <!-- STATS_BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-3-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-3-brightgreen?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-4-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-4-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-0-orange?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-0-red?style=flat-square)
 <!-- STATS_BADGES:END -->
@@ -17,14 +17,14 @@ My personal collection of [LeetCode](https://leetcode.com/) solutions organized 
 <!-- PROGRESS_SUMMARY:START -->
 | Difficulty | Solved |
 | :--- | :---: |
-| Easy | 3 |
+| Easy | 4 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **3** |
+| **Total** | **4** |
 
 | Language | Problems |
 | :--- | :---: |
-| C++ | 3 |
+| C++ | 4 |
 <!-- PROGRESS_SUMMARY:END -->
 
 ---
@@ -57,4 +57,5 @@ Each problem lives in its own folder with its solution file(s) and notes:
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays, Hash Map, Two Pointers | [C++](easy/0001-two-sum/solution.cpp) | `O(n^2)` | `O(1)` |
 | 0026 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Arrays, Two Pointers, In-Place Modification | [C++](easy/0026-remove-duplicates-from-sorted-array/solution.cpp) | `O(n)` | `O(1)` |
 | 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays, Greedy, Sliding Window, 1D DP | [C++](easy/0121-best-time-to-buy-and-sell-stock/solution.cpp) | `O(n)` | `O(1)` |
+| 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays, Hash Set, Sorting | [C++](easy/0217-contains-duplicate/solution.cpp) | — | `O(n)` |
 <!-- PROBLEMS_TABLE:END -->
