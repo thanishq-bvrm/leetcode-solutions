@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
 <!-- STATS_BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-0-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-0-brightgreen?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-1-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-1-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-0-orange?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-0-red?style=flat-square)
 <!-- STATS_BADGES:END -->
@@ -17,10 +17,14 @@ My personal collection of [LeetCode](https://leetcode.com/) solutions organized 
 <!-- PROGRESS_SUMMARY:START -->
 | Difficulty | Solved |
 | :--- | :---: |
-| Easy | 0 |
+| Easy | 1 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **0** |
+| **Total** | **1** |
+
+| Language | Problems |
+| :--- | :---: |
+| C++ | 1 |
 <!-- PROGRESS_SUMMARY:END -->
 
 ---
@@ -48,5 +52,7 @@ Each problem lives in its own folder with its solution file(s) and notes:
 ## Problem Index
 
 <!-- PROBLEMS_TABLE:START -->
-*No solutions added yet.*
+| # | Problem | Difficulty | Topics | Solution(s) | Time | Space |
+| :---: | :--- | :---: | :--- | :--- | :---: | :---: |
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays, Hash Map, Two Pointers | [C++](easy/0001-two-sum/solution.cpp) | `O(n^2)` | `O(1)` |
 <!-- PROBLEMS_TABLE:END -->
