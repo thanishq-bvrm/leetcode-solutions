@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
 <!-- STATS_BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-7-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-7-brightgreen?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-8-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-8-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-0-orange?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-0-red?style=flat-square)
 <!-- STATS_BADGES:END -->
@@ -17,14 +17,14 @@ My personal collection of [LeetCode](https://leetcode.com/) solutions organized 
 <!-- PROGRESS_SUMMARY:START -->
 | Difficulty | Solved |
 | :--- | :---: |
-| Easy | 7 |
+| Easy | 8 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **7** |
+| **Total** | **8** |
 
 | Language | Problems |
 | :--- | :---: |
-| C++ | 7 |
+| C++ | 8 |
 <!-- PROGRESS_SUMMARY:END -->
 
 ---
@@ -59,6 +59,7 @@ Each problem lives in its own folder with its solution file(s) and notes:
 | 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Arrays, Math, Simulation | [C++](easy/0066-plus-one/solution.cpp) | `O(n)` | — |
 | 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Arrays, Two Pointers, In-Place Modification, Sorting | [C++](easy/0088-merge-sorted-array/solution.cpp) | `O((m + n) log(m + n))` | `O(log(m + n))` |
 | 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays, Greedy, Sliding Window, 1D DP | [C++](easy/0121-best-time-to-buy-and-sell-stock/solution.cpp) | `O(n)` | `O(1)` |
+| 0136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Arrays, Bit Manipulation, XOR Trick, Hash Set | [C++](easy/0136-single-number/solution.cpp) | — | `O(n)` |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays, Hash Set, Sorting | [C++](easy/0217-contains-duplicate/solution.cpp) | — | `O(n)` |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Arrays, Two Pointers, In-Place Modification | [C++](easy/0283-move-zeroes/solution.cpp) | — | — |
 <!-- PROBLEMS_TABLE:END -->
