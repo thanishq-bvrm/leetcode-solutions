@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# C / C++
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dSYM/
+a.out
+
+# Java / Kotlin
+*.class
+*.jar
+*.war
+target/
+build/
+
+# JavaScript / TypeScript
+node_modules/
+dist/
+*.log
+
+# Rust / Go
+Cargo.lock
+*.test
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
