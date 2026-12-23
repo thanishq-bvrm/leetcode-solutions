@@ -56,12 +56,12 @@ Each problem lives in its own folder with its solution file(s) and notes:
 | :---: | :--- | :---: | :--- | :--- | :---: | :---: |
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Arrays, Hash Map, Two Pointers | [C++](easy/0001-two-sum/solution.cpp) | `O(n^2)` | `O(1)` |
 | 0026 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Arrays, Two Pointers, In-Place Modification | [C++](easy/0026-remove-duplicates-from-sorted-array/solution.cpp) | `O(n)` | `O(1)` |
-| 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Arrays, Math, Simulation | [C++](easy/0066-plus-one/solution.cpp) | `O(n)` | — |
+| 0066 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Arrays, Math, Simulation | [C++](easy/0066-plus-one/solution.cpp) | `O(n)` | `O(1)` |
 | 0088 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Arrays, Two Pointers, In-Place Modification, Sorting | [C++](easy/0088-merge-sorted-array/solution.cpp) | `O((m + n) log(m + n))` | `O(log(m + n))` |
 | 0121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Arrays, Greedy, Sliding Window, 1D DP | [C++](easy/0121-best-time-to-buy-and-sell-stock/solution.cpp) | `O(n)` | `O(1)` |
-| 0136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Arrays, Bit Manipulation, XOR Trick, Hash Set | [C++](easy/0136-single-number/solution.cpp) | — | `O(n)` |
-| 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays, Hash Set, Sorting | [C++](easy/0217-contains-duplicate/solution.cpp) | — | `O(n)` |
+| 0136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Arrays, Bit Manipulation, XOR Trick, Hash Set | [C++](easy/0136-single-number/solution.cpp) | `O(n)` | `O(n)` |
+| 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays, Hash Set, Sorting | [C++](easy/0217-contains-duplicate/solution.cpp) | `O(n)` | `O(n)` |
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Arrays, Math, Bit Manipulation, XOR Trick | [C++](easy/0268-missing-number/solution.cpp) | `O(n)` | `O(1)` |
-| 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Arrays, Two Pointers, In-Place Modification | [C++](easy/0283-move-zeroes/solution.cpp) | — | — |
-| 0350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | Arrays, Hash Map, Frequency Counting, Two Pointers | [C++](easy/0350-intersection-of-two-arrays-ii/solution.cpp) | — | — |
+| 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Arrays, Two Pointers, In-Place Modification | [C++](easy/0283-move-zeroes/solution.cpp) | `O(n^2)` | `O(n)` |
+| 0350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | Arrays, Hash Map, Frequency Counting, Two Pointers | [C++](easy/0350-intersection-of-two-arrays-ii/solution.cpp) | `O(n log n + m log m + k^2)` | `O(log n + log m)` |
 <!-- PROBLEMS_TABLE:END -->

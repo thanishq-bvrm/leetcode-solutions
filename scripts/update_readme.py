@@ -51,8 +51,8 @@ FOLDER_RE = re.compile(r"^(\d+)[-_.\s]+(.+)$")
 FIELD_RE = {
     "url": re.compile(r"\*\*LeetCode:\*\*\s*\[[^\]]*\]\((https?://[^)\s]+)\)", re.IGNORECASE),
     "topics": re.compile(r"\*\*Topics:\*\*\s*(.+)", re.IGNORECASE),
-    "time": re.compile(r"\*\*Time(?:\s+Complexity)?:\*\*\s*`?([^`\n—]+?)`?(?:\s+—|\s*$)", re.IGNORECASE),
-    "space": re.compile(r"\*\*Space(?:\s+Complexity)?:\*\*\s*`?([^`\n—]+?)`?(?:\s+—|\s*$)", re.IGNORECASE),
+    "time": re.compile(r"\*\*Time(?:\s+Complexity)?:\*\*\s*`?([^`\n—]+?)`?(?:\s+—|\s*$)", re.IGNORECASE | re.MULTILINE),
+    "space": re.compile(r"\*\*Space(?:\s+Complexity)?:\*\*\s*`?([^`\n—]+?)`?(?:\s+—|\s*$)", re.IGNORECASE | re.MULTILINE),
 }
 
 
