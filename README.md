@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
 <!-- STATS_BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-8-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-8-brightgreen?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-9-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-9-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-0-orange?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-0-red?style=flat-square)
 <!-- STATS_BADGES:END -->
@@ -17,14 +17,14 @@ My personal collection of [LeetCode](https://leetcode.com/) solutions organized 
 <!-- PROGRESS_SUMMARY:START -->
 | Difficulty | Solved |
 | :--- | :---: |
-| Easy | 8 |
+| Easy | 9 |
 | Medium | 0 |
 | Hard | 0 |
-| **Total** | **8** |
+| **Total** | **9** |
 
 | Language | Problems |
 | :--- | :---: |
-| C++ | 8 |
+| C++ | 9 |
 <!-- PROGRESS_SUMMARY:END -->
 
 ---
@@ -62,4 +62,5 @@ Each problem lives in its own folder with its solution file(s) and notes:
 | 0136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Arrays, Bit Manipulation, XOR Trick, Hash Set | [C++](easy/0136-single-number/solution.cpp) | — | `O(n)` |
 | 0217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Arrays, Hash Set, Sorting | [C++](easy/0217-contains-duplicate/solution.cpp) | — | `O(n)` |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Arrays, Two Pointers, In-Place Modification | [C++](easy/0283-move-zeroes/solution.cpp) | — | — |
+| 0350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | Arrays, Hash Map, Frequency Counting, Two Pointers | [C++](easy/0350-intersection-of-two-arrays-ii/solution.cpp) | — | — |
 <!-- PROBLEMS_TABLE:END -->
