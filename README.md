@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
 <!-- STATS_BADGES:START -->
-![Total Solved](https://img.shields.io/badge/Total%20Solved-15-blue?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-14-brightgreen?style=flat-square)
+![Total Solved](https://img.shields.io/badge/Total%20Solved-16-blue?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-15-brightgreen?style=flat-square)
 ![Medium](https://img.shields.io/badge/Medium-1-orange?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-0-red?style=flat-square)
 <!-- STATS_BADGES:END -->
@@ -17,14 +17,14 @@ My personal collection of [LeetCode](https://leetcode.com/) solutions organized 
 <!-- PROGRESS_SUMMARY:START -->
 | Difficulty | Solved |
 | :--- | :---: |
-| Easy | 14 |
+| Easy | 15 |
 | Medium | 1 |
 | Hard | 0 |
-| **Total** | **15** |
+| **Total** | **16** |
 
 | Language | Problems |
 | :--- | :---: |
-| C++ | 15 |
+| C++ | 16 |
 <!-- PROGRESS_SUMMARY:END -->
 
 ---
@@ -67,6 +67,7 @@ Each problem lives in its own folder with its solution file(s) and notes:
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Arrays, Two Pointers, In-Place Modification | [C++](easy/0283-move-zeroes/solution.cpp) | `O(n^2)` | `O(n)` |
 | 0350 | [Intersection of Two Arrays II](https://leetcode.com/problems/intersection-of-two-arrays-ii/) | Easy | Arrays, Hash Map, Frequency Counting, Two Pointers | [C++](easy/0350-intersection-of-two-arrays-ii/solution.cpp) | `O(n log n + m log m + k^2)` | `O(log n + log m)` |
 | 0448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | Arrays, Cyclic Sort / Index Marking | [C++](easy/0448-find-all-numbers-disappeared-in-an-array/solution.cpp) | `O(n)` | `O(n)` |
+| 1470 | [Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | Easy | Arrays, Two Pointers, Bit Manipulation | [C++](easy/1470-shuffle-the-array/solution.cpp) | `O(n)` | `O(n)` |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Arrays, Prefix Sum, In-Place Modification | [C++](easy/1480-running-sum-of-1d-array/solution.cpp) | `O(n)` | `O(1)` |
 | 1672 | [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/) | Easy | Arrays, 2D Matrix | [C++](easy/1672-richest-customer-wealth/solution.cpp) | `O(m * n)` | `O(m)` |
 <!-- PROBLEMS_TABLE:END -->
